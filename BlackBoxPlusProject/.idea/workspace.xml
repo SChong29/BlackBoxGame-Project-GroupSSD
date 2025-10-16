@@ -1,0 +1,212 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ArtifactsWorkspaceSettings">
+    <artifacts-to-build>
+      <artifact name="BlackBoxPlusProject:jar" />
+    </artifacts-to-build>
+  </component>
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="ac19e2eb-ab7c-4fbb-8867-cb10cd824019" name="Changes" comment="updating rays again">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="module-info" />
+        <option value="FxmlFile" />
+        <option value="Enum" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;SChong29&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/Daniel7Fallon/SEP2-2024_Group27_SSD.git&quot;,
+    &quot;accountId&quot;: &quot;f1c6b245-120a-4ee0-b6ef-e3fa20d5a456&quot;
+  }
+}</component>
+  <component name="ProjectColorInfo">{
+    &quot;customColor&quot;: &quot;&quot;,
+    &quot;associatedIndex&quot;: 3
+    }</component>
+  <component name="ProjectId" id="2cx9L11zfZ1JOAyQcTGihWoqzta" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Application.mainApplication.executor&quot;: &quot;Run&quot;,
+    &quot;Downloaded.Files.Path.Enabled&quot;: &quot;false&quot;,
+    &quot;JUnit.HexagonalBoardControllerTest.executor&quot;: &quot;Run&quot;,
+    &quot;Repository.Attach.Annotations&quot;: &quot;false&quot;,
+    &quot;Repository.Attach.JavaDocs&quot;: &quot;false&quot;,
+    &quot;Repository.Attach.Sources&quot;: &quot;false&quot;,
+    &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;WebServerToolWindowFactoryState&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/DELL/Desktop/Stage2 Sem2/COMP20280 - Data Structures/data-structures-Daniel7Fallon&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;SDKs&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.15527344&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.41034484&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;jvm.logging&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="RunAnythingCache">
+    <option name="myCommands">
+      <command value="mainApplication" />
+      <command value="mvn clean" />
+      <command value="mvn install" />
+    </option>
+  </component>
+  <component name="RunManager" selected="Application.mainApplication">
+    <configuration name="mainApplication" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="mainPackage.mainApplication" />
+      <module name="BlackBoxPlusProject" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="mainPackage.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="BlackBoxPlusProject-1.0-SNAPSHOT-shaded.jar" type="JarApplication" temporary="true">
+      <option name="JAR_PATH" value="$PROJECT_DIR$/target/BlackBoxPlusProject-1.0-SNAPSHOT-shaded.jar" />
+      <method v="2" />
+    </configuration>
+    <configuration name="BlackBoxPlusProject-1.0-SNAPSHOT.jar" type="JarApplication" temporary="true">
+      <option name="JAR_PATH" value="$PROJECT_DIR$/target/BlackBoxPlusProject-1.0-SNAPSHOT.jar" />
+      <method v="2" />
+    </configuration>
+    <configuration name="BlackBoxPlusProject.jar" type="JarApplication" temporary="true">
+      <option name="JAR_PATH" value="$PROJECT_DIR$/BlackBoxPlusProject.jar" />
+      <option name="VM_PARAMETERS" value="--module-path &quot;C:\Users\DELL\Downloads\javafx-sdk-21.0.2\lib&quot; --add-modules javafx.controls,javafx.fxml" />
+      <option name="ALTERNATIVE_JRE_PATH" />
+      <method v="2" />
+    </configuration>
+    <list>
+      <item itemvalue="Application.mainApplication" />
+      <item itemvalue="JAR Application.BlackBoxPlusProject-1.0-SNAPSHOT-shaded.jar" />
+      <item itemvalue="JAR Application.BlackBoxPlusProject-1.0-SNAPSHOT.jar" />
+      <item itemvalue="JAR Application.BlackBoxPlusProject.jar" />
+    </list>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.mainApplication" />
+        <item itemvalue="JAR Application.BlackBoxPlusProject-1.0-SNAPSHOT-shaded.jar" />
+        <item itemvalue="JAR Application.BlackBoxPlusProject-1.0-SNAPSHOT.jar" />
+        <item itemvalue="JAR Application.BlackBoxPlusProject.jar" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-9f38398b9061-18abd8497189-intellij.indexing.shared.core-IU-241.14494.240" />
+        <option value="bundled-js-predefined-1d06a55b98c1-74d2a5396914-JavaScript-IU-241.14494.240" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="ac19e2eb-ab7c-4fbb-8867-cb10cd824019" name="Changes" comment="" />
+      <created>1709042305902</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1709042305902</updated>
+      <workItem from="1709042306628" duration="2562000" />
+      <workItem from="1709559849148" duration="494000" />
+      <workItem from="1709564458455" duration="67000" />
+      <workItem from="1709570015256" duration="113000" />
+      <workItem from="1709634554698" duration="26745000" />
+      <workItem from="1709734100386" duration="1307000" />
+      <workItem from="1709746668519" duration="170000" />
+      <workItem from="1709811067610" duration="999000" />
+      <workItem from="1709818366079" duration="149000" />
+      <workItem from="1709634554698" duration="25110000" />
+      <workItem from="1709753634147" duration="7301000" />
+      <workItem from="1711214687770" duration="2227000" />
+      <workItem from="1711463597740" duration="13742000" />
+      <workItem from="1712151462985" duration="372000" />
+      <workItem from="1711463597740" duration="13494000" />
+      <workItem from="1711620887358" duration="405000" />
+      <workItem from="1712221705543" duration="3948000" />
+      <workItem from="1712226064171" duration="866000" />
+      <workItem from="1712226975408" duration="1495000" />
+      <workItem from="1712228477235" duration="482000" />
+      <workItem from="1712655564897" duration="2855000" />
+      <workItem from="1712658726449" duration="562000" />
+      <workItem from="1712676390782" duration="255000" />
+      <workItem from="1712770223208" duration="1477000" />
+      <workItem from="1712771748487" duration="333000" />
+      <workItem from="1712776321067" duration="33000" />
+      <workItem from="1713195708449" duration="4555000" />
+      <workItem from="1713267414119" duration="97000" />
+      <workItem from="1713547464013" duration="1696000" />
+      <workItem from="1713608637849" duration="18000" />
+    </task>
+    <task id="LOCAL-00001" summary="updating rays">
+      <option name="closed" value="true" />
+      <created>1709850641846</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1709850641846</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="updating rays" />
+    <MESSAGE value="updating rays again" />
+    <option name="LAST_COMMIT_MESSAGE" value="updating rays again" />
+  </component>
+  <component name="XSLT-Support.FileAssociations.UIState">
+    <expand />
+    <select />
+  </component>
+</project>
